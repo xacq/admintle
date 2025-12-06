@@ -51,7 +51,6 @@
 .DS_Store
 .sqlite
 server/admintle.sqlite
-.env.local
 .env.development.local
 .env.test.local
 .env.production.local
@@ -59,3 +58,7 @@ server/admintle.sqlite
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+temp_auto_push.bat
+temp_interactive_push.bat
+branch_structure.json
+config.bat
